@@ -25,3 +25,4 @@ echo "1. Faire fondre le chocolat et le beurre." >> notes.md
 echo "2. Ajouter le sucre et les œufs, puis mélanger." >> notes.md
 echo "3. Incorporer la farine." >> notes.md
 echo "4. Verser dans un moule beurré et cuire à 180°C pendant 20 à 25 minutes." >> notes.md
+test branch
